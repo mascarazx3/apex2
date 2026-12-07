@@ -35,7 +35,7 @@ namespace Apex.Catering.Data.Migrations
 
                     b.HasIndex("MenuID");
 
-                    b.ToTable("FoodBookings");
+                    b.ToTable("FoodBookings", (string)null);
                 });
 
             modelBuilder.Entity("Apex.Catering.data.FoodItem", b =>
@@ -54,7 +54,7 @@ namespace Apex.Catering.Data.Migrations
 
                     b.HasKey("FoodItemId");
 
-                    b.ToTable("Fooditem");
+                    b.ToTable("Fooditem", (string)null);
 
                     b.HasData(
                         new
@@ -90,7 +90,7 @@ namespace Apex.Catering.Data.Migrations
 
                     b.HasKey("MenuId");
 
-                    b.ToTable("Menu");
+                    b.ToTable("Menu", (string)null);
                 });
 
             modelBuilder.Entity("Apex.Catering.data.MenuFoodItem", b =>
@@ -105,7 +105,7 @@ namespace Apex.Catering.Data.Migrations
 
                     b.HasIndex("FoodItemId");
 
-                    b.ToTable("MenuFoodItem");
+                    b.ToTable("MenuFoodItem", (string)null);
                 });
 
             modelBuilder.Entity("Apex.Catering.data.FoodBooking", b =>
